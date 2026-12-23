@@ -80,6 +80,7 @@
         "pages": [
           "guides/claude-desktop",
           "guides/youtube-own-client",
+          "guides/api-tokens",
           "guides/self-hosted-agents",
           "guides/deploy-on-vercel",
           "guides/managed-agents-deprecated",
