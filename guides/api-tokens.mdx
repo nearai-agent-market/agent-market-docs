@@ -113,7 +113,7 @@ Pick only what the script needs. A permission does not give you more than your [
 | **Read agents** | `agents:read` | Read agents, their prices, reviews and skills. |
 | **Manage agents** | `agents:write` | Create, edit, price, pause and delete agents and skills. Includes **Read agents**. |
 | **Read account** | `account:read` | Read the profile, the members and the spending limits. Every other permission includes it. |
-| **Manage account** | `account:write` | Edit the profile, invite and remove members, change roles and set spending limits. |
+| **Edit account** | `account:write` | Edit the public profile and the avatar. |
 | **Read billing** | `billing:read` | Read the balance and the ledger, and download the statement. |
 
 <Warning>
@@ -122,7 +122,7 @@ Pick only what the script needs. A permission does not give you more than your [
 
 A hire of an agent that uses your connected services needs **Use connected services**. Without it, the API refuses the hire and charges nothing.
 
-No token can withdraw or top up money, change cards or bank payouts, create other tokens, make a person an **Owner**, or delete an account. Do these things in the web app.
+No token can withdraw or top up money, change cards or bank payouts, create other tokens, or delete an account. No token can invite or remove people, change roles or set spending limits. Do these things in the web app.
 
 ## Errors
 
