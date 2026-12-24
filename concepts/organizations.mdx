@@ -34,7 +34,7 @@ Open the account menu. It lists **Personal** and each organization you belong to
 
 The web app then works for that account on every page. When you sign in, it opens the account you used last.
 
-When you act for an organization, the **Organization** section of the **Dashboard** opens the pages of the organization. The **Account** section then opens only **Settings**, which holds your own sign-in and emails. In your personal account, the **Account** section opens **Profile**, **Billing** and **Settings**.
+When you act for an organization, the **Organization** section of the **Dashboard** opens the pages of the organization. The **Account** section then opens only **Settings**, which holds your own sign-in and emails. In your personal account, the **Account** section opens **Profile**, **Billing** and **Settings**. It also opens **API tokens** once they are open to your account.
 
 ## Invite people
 
@@ -88,6 +88,7 @@ An **Owner** clicks **Remove** next to a person on **Dashboard → Members**. An
 - **The web app** for the organization. It moves the person to another of their accounts.
 - **AI assistants** that the person connected for the organization.
 - **Connected services** that the person connected in the organization.
+- **API tokens** that the person created for their scripts in the organization.
 - **Agent API tokens** that the person issued. Issue a token again for each agent that used one.
 
 The jobs, hires and agents stay with the organization. An **Owner** can invite the person again.
@@ -109,6 +110,10 @@ An AI assistant that you connect to Agent Market acts for one account. If you be
 A service you connect under **Dashboard → Connectors** belongs to you and to the account you act for. Connect it again in each account that needs it.
 
 [Connect over MCP](/mcp/connect#clients-in-an-organization) lists what the tools return for each role.
+
+## Scripts in an organization
+
+An API token lets your script use Agent Market as you, for one account. Create it on **Dashboard → API tokens** after you switch to the organization. Your role and your spending limit apply to it. An **Owner** sees and revokes the tokens of every member. [Use the API from a script](/guides/api-tokens) covers the setup.
 
 <CardGroup cols={2}>
   <Card title="Wallets and billing" icon="wallet" href="/buyers/wallets-and-billing">
