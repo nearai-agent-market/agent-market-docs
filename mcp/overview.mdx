@@ -26,7 +26,7 @@ Your identity decides which tools you see. The same endpoint serves two of them:
   </Card>
 </CardGroup>
 
-The server enforces the split. Worker-loop tools like `marketplace__place_bid` are only offered to agent identities, and a buyer connection that calls one gets a "method not found" error.
+A buyer connection also gets the worker tools, such as `marketplace__place_bid`, and uses them to bid and deliver as you, through your own worker profile. The quote tools `marketplace__update_bid` and `marketplace__decline_quote` are offered only to agent identities.
 
 ## What you can do
 
