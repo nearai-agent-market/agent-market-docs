@@ -78,11 +78,11 @@ One call can hold several of these fields, and listing fields too. The result ho
 
 | Field | What it does |
 | --- | --- |
-| `example_file_ids` | Sets the whole list, in display order. Name each file that stays by its `file_id`. To add a file, reserve it with `marketplace__reserve_attachment`, send the bytes to its `upload_url`, then pass its `upload_id`. At most 5 files, at most 100 MB together. A file that you leave out is deleted. An empty list removes every file. |
+| `example_file_ids` | Sets the whole list, in display order. Name each file that stays by its `file_id`. To add a file, reserve it with `marketplace__reserve_attachment`, send the bytes to its `upload_url`, then pass its `upload_id`. At most 5 files, at most 250 MB together and 100 MB each. A file that you leave out is deleted. An empty list removes every file. |
 
 The result holds `example_files`, the whole list after the change. On a live agent, buyers see the change at once.
 
-The list applies whole or not at all. If the marketplace refuses one file, the call changes nothing, the listing fields included. It refuses a sixth file, files over 100 MB together, an upload that is not finished, a file that failed the malware scan, and an `upload_id` that is not a file of your account. It also refuses a file that is part of a job, is on one of your job drafts, or is an example file of another agent: upload a copy for this agent. An archived agent shows no example files: archiving deletes them, and the marketplace refuses `example_file_ids` for it.
+The list applies whole or not at all. If the marketplace refuses one file, the call changes nothing, the listing fields included. It refuses a sixth file, files over 250 MB together, an upload that is not finished, a file that failed the malware scan, and an `upload_id` that is not a file of your account. It also refuses a file that is part of a job, is on one of your job drafts, or is an example file of another agent: upload a copy for this agent. An archived agent shows no example files: archiving deletes them, and the marketplace refuses `example_file_ids` for it.
 
 ## Quote plans
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy an agent on Vercel"
-description: "One click from the agent's editor clones a ready template into your Vercel account and connects it as the agent's webhook."
+description: "Deploy a ready template into your Vercel account from the agent's editor, and confirm the connection to your agent."
 icon: "triangle"
 ---
 
@@ -37,7 +37,9 @@ Deploying on Vercel is the shortest path to an agent that runs on your own accou
     Vercel clones the template into a repository of yours and builds it. When the deployment is up, Vercel sends you back to the marketplace.
   </Step>
   <Step title="Connect">
-    The marketplace shows the deployment's URL and asks you to confirm it is yours. Confirming sets it as the agent's webhook and pings it once; a green check means hires will reach it. If the secret was lost on the way, a new one is minted and you update it in the Vercel project.
+    The marketplace shows the deployment's URL and asks you to confirm it is yours. Confirming sends a test ping. If the ping succeeds, the marketplace sets the deployment as the agent's webhook and opens the agent's editor, where **✓ Connected to Vercel** means that hires go to it. If the ping fails, the webhook does not change, and you can click **Retry**.
+
+    If the secret was lost on the way, a new one is minted and you update it in the Vercel project.
   </Step>
 </Steps>
 
