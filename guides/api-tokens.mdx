@@ -143,7 +143,8 @@ The API returns JSON with a code in `error` and a text in `message`.
 | `401` | `unauthorized` | The token is wrong, expired or revoked. |
 | `403` | `insufficient_scope` | The token lacks a permission. `message` names the scope. |
 | `403` | `api_token_not_accepted` | No token can use this route. |
-| `403` | `forbidden` | Your role does not allow the action, or the token belongs to another account. |
+| `403` | `insufficient_role` | Your role does not allow the action. |
+| `403` | `forbidden` | The token belongs to another account. |
 
 ## When a token stops
 
